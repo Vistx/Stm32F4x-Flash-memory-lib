@@ -1,0 +1,19 @@
+# STM32CubeIDE build folders
+Debug/
+Release/
+
+# STM32CubeIDE generated files
+*.launch
+*.log
+*.settings/
+*.mxproject
+*.project
+*.cproject
+
+# Object files
+*.o
+*.d
+*.elf
+*.map
+
+# Backup files
