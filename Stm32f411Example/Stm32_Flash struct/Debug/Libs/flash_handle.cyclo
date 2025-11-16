@@ -1,7 +1,0 @@
-../Libs/flash_handle.c:15:9:write_flash	5
-../Libs/flash_handle.c:33:6:flash_erase_sector	1
-../Libs/flash_handle.c:53:6:flash_write_field_safe	3
-../Libs/flash_handle.c:68:9:is_field_initialized	3
-../Libs/flash_handle.c:78:24:flash_get_field_address	1
-../Libs/flash_handle.c:83:6:flash_write_bit_in_field	5
-../Libs/flash_handle.c:107:9:flash_read_bit_in_field	2
